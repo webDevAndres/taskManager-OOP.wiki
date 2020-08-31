@@ -34,7 +34,7 @@ This page will explain how the code works for this project.
 [`splice() method`](https://www.w3schools.com/jsref/jsref_splice.asp)
 [`join() method`](https://www.w3schools.com/jsref/jsref_join.asp)
 [`filter() method`](https://www.w3schools.com/jsref/jsref_filter.asp)
-[OR operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_Operators#Comparison)
+[`OR operator`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_Operators#Comparison)
 
 ***
 
