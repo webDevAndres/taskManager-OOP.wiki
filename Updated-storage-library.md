@@ -19,5 +19,5 @@ The get method uses the `getItem() method of the localStorage property to get th
 The set method accepts a string parameter of a string that will be stored in localStorage using the `setItem() method`.
 The clear method will use the `setItem() method` to set the value of the key to an empty string.
 
-The second prototype object, stringArrayPrototype, inherits the locaStoragePrototype object by using the object.create() method. Then it extends it by overriding the get and set methods.
+The second prototype object, stringArrayPrototype, inherits the localStoragePrototype object by using the object.create() method. Then it extends it by overriding the get and set methods.
 
