@@ -1,1 +1,1 @@
-1
+Each of the methods in the tasklist object now return the this keyword. This is done so that the methods can be chained.
